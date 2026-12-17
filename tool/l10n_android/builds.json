@@ -1,0 +1,12 @@
+{
+  "buildCouldNotBeShared": {
+    "en": "The build couldn't be shared.",
+    "de": "Der Build konnte nicht geteilt werden.",
+    "description": "Snack bar when Android's share sheet fails to open for Share build. iOS's share sheet can't fail this way."
+  },
+  "shareBuildMessage": {
+    "en": "Open this link with DPS Calculator to import the build.",
+    "de": "Öffne diesen Link mit DPS Calculator, um den Build zu importieren.",
+    "description": "Text shared with a build's link. iOS says \"on an iPhone\"; the Android app opens the same links, so the platform is left out."
+  }
+}

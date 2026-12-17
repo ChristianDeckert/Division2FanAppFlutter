@@ -1,0 +1,17 @@
+{
+  "andListPair": {
+    "en": "%@ and %@",
+    "de": "%@ und %@",
+    "description": "A list of two names, as iOS formats lists (ListFormatStyle .and)."
+  },
+  "andListMiddle": {
+    "en": "%@, %@",
+    "de": "%@, %@",
+    "description": "Appends a middle item to a list of three or more names."
+  },
+  "andListEnd": {
+    "en": "%@, and %@",
+    "de": "%@ und %@",
+    "description": "Appends the last item to a list of three or more names."
+  }
+}

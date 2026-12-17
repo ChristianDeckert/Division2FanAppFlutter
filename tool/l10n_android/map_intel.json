@@ -1,0 +1,42 @@
+{
+  "openInBrowser": {
+    "en": "Open in browser",
+    "de": "Im Browser öffnen",
+    "description": "Map tab: opens division2map.com in the browser. Android's counterpart of the iOS \"Open in Safari\"."
+  },
+  "linkCouldNotBeOpened": {
+    "en": "The link could not be opened.",
+    "de": "Der Link konnte nicht geöffnet werden.",
+    "description": "Snack bar when no app on the device opens a link from the Map or Intel tab."
+  },
+  "mapServerReturnedError": {
+    "en": "The map server returned error %lld.",
+    "de": "Der Kartenserver meldete Fehler %lld.",
+    "description": "Map tab error message; the placeholder is the HTTP status code, e.g. 503. iOS shows the system's text for the status code, which Android does not have."
+  },
+  "mapServerNotFound": {
+    "en": "The map server could not be found. Check your internet connection.",
+    "de": "Der Kartenserver wurde nicht gefunden. Prüfe deine Internetverbindung.",
+    "description": "Map tab error message when the server's name can't be looked up, which is also what Android reports when the device is offline. iOS shows the system's text for the network error, which Android does not have."
+  },
+  "mapServerConnectionFailed": {
+    "en": "Could not connect to the map server.",
+    "de": "Keine Verbindung zum Kartenserver möglich.",
+    "description": "Map tab error message when the connection to the map server fails or is refused. iOS shows the system's text for the network error, which Android does not have."
+  },
+  "mapServerTimedOut": {
+    "en": "The map server took too long to respond.",
+    "de": "Der Kartenserver hat zu lange nicht geantwortet.",
+    "description": "Map tab error message when loading the map times out. iOS shows the system's text for the network error, which Android does not have."
+  },
+  "mapSecureConnectionFailed": {
+    "en": "A secure connection to the map server could not be made.",
+    "de": "Es konnte keine sichere Verbindung zum Kartenserver hergestellt werden.",
+    "description": "Map tab error message when the TLS handshake with the map server fails. iOS shows the system's text for the network error, which Android does not have."
+  },
+  "mapCouldNotBeLoaded": {
+    "en": "The map could not be loaded.",
+    "de": "Die Karte konnte nicht geladen werden.",
+    "description": "Map tab error message for any other failure of the web view. iOS shows the system's text for the error, which Android does not have."
+  }
+}

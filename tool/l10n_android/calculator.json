@@ -1,0 +1,17 @@
+{
+  "noResultsForValue": {
+    "en": "No Results for “%@”",
+    "de": "Keine Ergebnisse für „%@“",
+    "description": "Gun picker: title when the search finds no gun; the placeholder is the search text. iOS shows the system's ContentUnavailableView.search title, which Android does not have."
+  },
+  "checkTheSpellingOrTryANewSearch": {
+    "en": "Check the spelling or try a new search.",
+    "de": "Überprüfe die Schreibweise oder versuche es mit einer neuen Suche.",
+    "description": "Gun picker: shown below the no-results title. iOS shows the system's ContentUnavailableView.search description, which Android does not have."
+  },
+  "damageTooLargeToChart": {
+    "en": "The damage is too large to chart. Check the inputs above.",
+    "de": "Der Schaden ist zu groß für das Diagramm. Prüfe die Eingaben oben.",
+    "description": "DPS over time panel: shown instead of the chart when the inputs are so large that the damage overflows to infinity. iOS has no such message."
+  }
+}

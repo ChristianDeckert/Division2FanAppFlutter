@@ -1,0 +1,1551 @@
+{
+  "@@locale": "en",
+  "valueDps": "{p0} DPS",
+  "@valueDps": {
+    "description": "From the iOS app's string catalog.",
+    "placeholders": {
+      "p0": {
+        "type": "String"
+      }
+    }
+  },
+  "valueGoesBackToTheExampleValues": "{p0} goes back to the example values and loses its name.",
+  "@valueGoesBackToTheExampleValues": {
+    "description": "From the iOS app's string catalog.",
+    "placeholders": {
+      "p0": {
+        "type": "String"
+      }
+    }
+  },
+  "valueHasNoBackpackBonusHereThe": "{p0} has no backpack bonus here; the set was imported without it.",
+  "@valueHasNoBackpackBonusHereThe": {
+    "description": "From the iOS app's string catalog.",
+    "placeholders": {
+      "p0": {
+        "type": "String"
+      }
+    }
+  },
+  "valueHasNoChestBonusHereThe": "{p0} has no chest bonus here; the set was imported without it.",
+  "@valueHasNoChestBonusHereThe": {
+    "description": "From the iOS app's string catalog.",
+    "placeholders": {
+      "p0": {
+        "type": "String"
+      }
+    }
+  },
+  "valueHasNoPerfectVersionHereThe": "{p0} has no perfect version here; the normal one was imported.",
+  "@valueHasNoPerfectVersionHereThe": {
+    "description": "From the iOS app's string catalog.",
+    "placeholders": {
+      "p0": {
+        "type": "String"
+      }
+    }
+  },
+  "valueIsNotInTheLinkValue": "{p0} is not in the link; {p1} was used.",
+  "@valueIsNotInTheLinkValue": {
+    "description": "From the iOS app's string catalog.",
+    "placeholders": {
+      "p0": {
+        "type": "String"
+      },
+      "p1": {
+        "type": "String"
+      }
+    }
+  },
+  "valueIsReplacedByACopyOf": "{p0} is replaced by a copy of {p1}.",
+  "@valueIsReplacedByACopyOf": {
+    "description": "From the iOS app's string catalog.",
+    "placeholders": {
+      "p0": {
+        "type": "String"
+      },
+      "p1": {
+        "type": "String"
+      }
+    }
+  },
+  "valueWasSwitchedOffValue": "{p0} was switched off: {p1}",
+  "@valueWasSwitchedOffValue": {
+    "description": "From the iOS app's string catalog.",
+    "placeholders": {
+      "p0": {
+        "type": "String"
+      },
+      "p1": {
+        "type": "String"
+      }
+    }
+  },
+  "valueSExoticTalentIsNotIn": "{p0}''s exotic talent is not in the modifier list, so it was not switched on.",
+  "@valueSExoticTalentIsNotIn": {
+    "description": "From the iOS app's string catalog.",
+    "placeholders": {
+      "p0": {
+        "type": "String"
+      }
+    }
+  },
+  "valueValue": "{p0}: {p1}",
+  "@valueValue": {
+    "description": "From the iOS app's string catalog.",
+    "placeholders": {
+      "p0": {
+        "type": "String"
+      },
+      "p1": {
+        "type": "String"
+      }
+    }
+  },
+  "valueRpmValueRoundsReloadValue": "{p0} RPM · {p1} rounds · reload {p2}",
+  "@valueRpmValueRoundsReloadValue": {
+    "description": "From the iOS app's string catalog.",
+    "placeholders": {
+      "p0": {
+        "type": "int",
+        "format": "decimalPattern"
+      },
+      "p1": {
+        "type": "int",
+        "format": "decimalPattern"
+      },
+      "p2": {
+        "type": "String"
+      }
+    }
+  },
+  "valueSavedModifiersNoLongerExistAnd": "{p0} saved modifiers no longer exist and were removed.",
+  "@valueSavedModifiersNoLongerExistAnd": {
+    "description": "From the iOS app's string catalog.",
+    "placeholders": {
+      "p0": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "valueValuesNeedFixingBelow": "{p0} values need fixing below.",
+  "@valueValuesNeedFixingBelow": {
+    "description": "From the iOS app's string catalog.",
+    "placeholders": {
+      "p0": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "valueS": "{p0} s",
+  "@valueS": {
+    "description": "From the iOS app's string catalog.",
+    "placeholders": {
+      "p0": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "acceptsDpsCalculatorShareLinksAndDjtickle": "Accepts DPS Calculator share links and djtickle calculator links. Nothing is downloaded.",
+  "@acceptsDpsCalculatorShareLinksAndDjtickle": {
+    "description": "From the iOS app's string catalog."
+  },
+  "accuracy": "Accuracy",
+  "@accuracy": {
+    "description": "From the iOS app's string catalog."
+  },
+  "active": "Active",
+  "@active": {
+    "description": "From the iOS app's string catalog."
+  },
+  "addsTheEventBonus50PercentReload": "Adds the event bonus: +50 % reload speed. Enter your stats without it.",
+  "@addsTheEventBonus50PercentReload": {
+    "description": "From the iOS app's string catalog."
+  },
+  "addsTheEventBonuses25PercentCrit": "Adds the event bonuses: +25 % crit chance, +50 % crit damage, +25 % magazine size and reload speed, crit chance cap 85 %. Enter your stats without them.",
+  "@addsTheEventBonuses25PercentCrit": {
+    "description": "From the iOS app's string catalog."
+  },
+  "addsTheEventBonuses60PercentHeadshot": "Adds the event bonuses: +60 % headshot damage, +30 % weapon damage. Enter your stats without them.",
+  "@addsTheEventBonuses60PercentHeadshot": {
+    "description": "From the iOS app's string catalog."
+  },
+  "afterValueS": "After {p0} s",
+  "@afterValueS": {
+    "description": "From the iOS app's string catalog.",
+    "placeholders": {
+      "p0": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "allTargets": "All targets",
+  "@allTargets": {
+    "description": "From the iOS app's string catalog."
+  },
+  "amplifiedDamage": "Amplified damage",
+  "@amplifiedDamage": {
+    "description": "From the iOS app's string catalog."
+  },
+  "anythingNotInTheModifierList": "Anything not in the modifier list.",
+  "@anythingNotInTheModifierList": {
+    "description": "From the iOS app's string catalog."
+  },
+  "apply": "Apply",
+  "@apply": {
+    "description": "From the iOS app's string catalog."
+  },
+  "applyCopiesTheCheckedValuesIntoThe": "Apply copies the checked values into the selected build.",
+  "@applyCopiesTheCheckedValuesIntoThe": {
+    "description": "From the iOS app's string catalog."
+  },
+  "armor": "Armor",
+  "@armor": {
+    "description": "From the iOS app's string catalog."
+  },
+  "armorInCover": "Armor · in cover",
+  "@armorInCover": {
+    "description": "From the iOS app's string catalog."
+  },
+  "armorOutOfCover": "Armor · out of cover",
+  "@armorOutOfCover": {
+    "description": "From the iOS app's string catalog."
+  },
+  "asShownInGameIncludingThe25": "As shown in game, including the 25 % base.",
+  "@asShownInGameIncludingThe25": {
+    "description": "From the iOS app's string catalog."
+  },
+  "asShownInGameIncludingTheWeapon": "As shown in game, including the weapon''s built-in bonus.",
+  "@asShownInGameIncludingTheWeapon": {
+    "description": "From the iOS app's string catalog."
+  },
+  "assaultRifle": "Assault rifle",
+  "@assaultRifle": {
+    "description": "From the iOS app's string catalog."
+  },
+  "augments": "Augments",
+  "@augments": {
+    "description": "From the iOS app's string catalog."
+  },
+  "averageHit": "Average hit",
+  "@averageHit": {
+    "description": "From the iOS app's string catalog."
+  },
+  "backgroundVideo": "Background video",
+  "@backgroundVideo": {
+    "description": "From the iOS app's string catalog."
+  },
+  "backpackTalent": "Backpack talent",
+  "@backpackTalent": {
+    "description": "From the iOS app's string catalog."
+  },
+  "body": "Body",
+  "@body": {
+    "description": "From the iOS app's string catalog."
+  },
+  "bonuses": "Bonuses",
+  "@bonuses": {
+    "description": "From the iOS app's string catalog."
+  },
+  "bordaFontAtMyfonts": "Borda font at MyFonts",
+  "@bordaFontAtMyfonts": {
+    "description": "From the iOS app's string catalog."
+  },
+  "buildValue": "Build {p0}",
+  "@buildValue": {
+    "description": "From the iOS app's string catalog.",
+    "placeholders": {
+      "p0": {
+        "type": "String"
+      }
+    }
+  },
+  "buildActions": "Build actions",
+  "@buildActions": {
+    "description": "From the iOS app's string catalog."
+  },
+  "buildName": "Build name",
+  "@buildName": {
+    "description": "From the iOS app's string catalog."
+  },
+  "buildsInThisLink": "Builds in this link",
+  "@buildsInThisLink": {
+    "description": "From the iOS app's string catalog."
+  },
+  "buildsUpFrom0StacksValue": "Builds up from 0 stacks: {p0}",
+  "@buildsUpFrom0StacksValue": {
+    "description": "From the iOS app's string catalog.",
+    "placeholders": {
+      "p0": {
+        "type": "String"
+      }
+    }
+  },
+  "burstDps": "Burst DPS",
+  "@burstDps": {
+    "description": "From the iOS app's string catalog."
+  },
+  "calculator": "Calculator",
+  "@calculator": {
+    "description": "From the iOS app's string catalog."
+  },
+  "cameraAccessIsOffAllowItIn": "Camera access is off. Allow it in Settings to scan with the camera.",
+  "@cameraAccessIsOffAllowItIn": {
+    "description": "From the iOS app's string catalog."
+  },
+  "cancel": "Cancel",
+  "@cancel": {
+    "description": "From the iOS app's string catalog."
+  },
+  "chanceToRefill2Rounds": "Chance to refill 2 rounds",
+  "@chanceToRefill2Rounds": {
+    "description": "From the iOS app's string catalog."
+  },
+  "changedOnImport": "Changed on import",
+  "@changedOnImport": {
+    "description": "From the iOS app's string catalog."
+  },
+  "changedSincePickingTheGunValue": "Changed since picking the gun: {p0}",
+  "@changedSincePickingTheGunValue": {
+    "description": "From the iOS app's string catalog.",
+    "placeholders": {
+      "p0": {
+        "type": "String"
+      }
+    }
+  },
+  "checkYourInputs": "Check your inputs",
+  "@checkYourInputs": {
+    "description": "From the iOS app's string catalog."
+  },
+  "chestTalent": "Chest talent",
+  "@chestTalent": {
+    "description": "From the iOS app's string catalog."
+  },
+  "choose": "Choose",
+  "@choose": {
+    "description": "From the iOS app's string catalog."
+  },
+  "chooseAScreenshot": "Choose a screenshot",
+  "@chooseAScreenshot": {
+    "description": "From the iOS app's string catalog."
+  },
+  "choosingAClassFillsRateOfFire": "Choosing a class fills rate of fire, magazine and reload. Built-in bonuses, already part of your stats: Headshot damage {p0} %",
+  "@choosingAClassFillsRateOfFire": {
+    "description": "From the iOS app's string catalog.",
+    "placeholders": {
+      "p0": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "choosingAClassFillsRateOfFire2": "Choosing a class fills rate of fire, magazine and reload. Built-in bonuses, already part of your stats: Headshot damage {p0} % · {p1} {p2} %",
+  "@choosingAClassFillsRateOfFire2": {
+    "description": "From the iOS app's string catalog.",
+    "placeholders": {
+      "p0": {
+        "type": "int",
+        "format": "decimalPattern"
+      },
+      "p1": {
+        "type": "String"
+      },
+      "p2": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "clear": "Clear",
+  "@clear": {
+    "description": "From the iOS app's string catalog."
+  },
+  "clearAll": "Clear all",
+  "@clearAll": {
+    "description": "From the iOS app's string catalog."
+  },
+  "collapsed": "Collapsed",
+  "@collapsed": {
+    "description": "From the iOS app's string catalog."
+  },
+  "compareBuilds": "Compare builds",
+  "@compareBuilds": {
+    "description": "From the iOS app's string catalog."
+  },
+  "conditionalWeaponDamage": "Conditional weapon damage",
+  "@conditionalWeaponDamage": {
+    "description": "From the iOS app's string catalog."
+  },
+  "coyoteSMaskRange": "Coyote''s Mask range",
+  "@coyoteSMaskRange": {
+    "description": "From the iOS app's string catalog."
+  },
+  "critBody": "Crit body",
+  "@critBody": {
+    "description": "From the iOS app's string catalog."
+  },
+  "critChanceCappedAtValuePercentPercent": "Crit chance capped at {p0} % (you have {p1} %)",
+  "@critChanceCappedAtValuePercentPercent": {
+    "description": "From the iOS app's string catalog.",
+    "placeholders": {
+      "p0": {
+        "type": "int",
+        "format": "decimalPattern"
+      },
+      "p1": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "critHead": "Crit head",
+  "@critHead": {
+    "description": "From the iOS app's string catalog."
+  },
+  "criticalHitChance": "Critical hit chance",
+  "@criticalHitChance": {
+    "description": "From the iOS app's string catalog."
+  },
+  "criticalHitDamage": "Critical hit damage",
+  "@criticalHitDamage": {
+    "description": "From the iOS app's string catalog."
+  },
+  "critsAndHeadshots": "Crits & headshots",
+  "@critsAndHeadshots": {
+    "description": "From the iOS app's string catalog."
+  },
+  "critsHeadshotsAndConditionalEffects": "Crits, headshots & conditional effects",
+  "@critsHeadshotsAndConditionalEffects": {
+    "description": "From the iOS app's string catalog."
+  },
+  "current": "Current",
+  "@current": {
+    "description": "From the iOS app's string catalog."
+  },
+  "dps": "DPS",
+  "@dps": {
+    "description": "From the iOS app's string catalog."
+  },
+  "dpsCalculator": "DPS Calculator",
+  "@dpsCalculator": {
+    "description": "From the iOS app's string catalog."
+  },
+  "dpsOverTime": "DPS over time",
+  "@dpsOverTime": {
+    "description": "From the iOS app's string catalog."
+  },
+  "dpsOverTimeChart": "DPS over time chart",
+  "@dpsOverTimeChart": {
+    "description": "From the iOS app's string catalog."
+  },
+  "damageInValueS": "Damage in {p0} s",
+  "@damageInValueS": {
+    "description": "From the iOS app's string catalog.",
+    "placeholders": {
+      "p0": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "damageInEachSecond": "Damage in each second",
+  "@damageInEachSecond": {
+    "description": "From the iOS app's string catalog."
+  },
+  "damagePerHit": "Damage per hit",
+  "@damagePerHit": {
+    "description": "From the iOS app's string catalog."
+  },
+  "damageToArmor": "Damage to armor",
+  "@damageToArmor": {
+    "description": "From the iOS app's string catalog."
+  },
+  "damageToArmorHealth": "Damage to armor / health",
+  "@damageToArmorHealth": {
+    "description": "From the iOS app's string catalog."
+  },
+  "damageToHealth": "Damage to health",
+  "@damageToHealth": {
+    "description": "From the iOS app's string catalog."
+  },
+  "damageToTargetOutOfCover": "Damage to target out of cover",
+  "@damageToTargetOutOfCover": {
+    "description": "From the iOS app's string catalog."
+  },
+  "dataValueValue": "Data: {p0} · {p1}",
+  "@dataValueValue": {
+    "description": "From the iOS app's string catalog.",
+    "placeholders": {
+      "p0": {
+        "type": "String"
+      },
+      "p1": {
+        "type": "String"
+      }
+    }
+  },
+  "deadeye": "Deadeye",
+  "@deadeye": {
+    "description": "From the iOS app's string catalog."
+  },
+  "disclaimer": "Disclaimer",
+  "@disclaimer": {
+    "description": "From the iOS app's string catalog."
+  },
+  "dismiss": "Dismiss",
+  "@dismiss": {
+    "description": "From the iOS app's string catalog."
+  },
+  "disputed": "Disputed",
+  "@disputed": {
+    "description": "From the iOS app's string catalog."
+  },
+  "done": "Done",
+  "@done": {
+    "description": "From the iOS app's string catalog."
+  },
+  "duplicateTo": "Duplicate to",
+  "@duplicateTo": {
+    "description": "From the iOS app's string catalog."
+  },
+  "echoAugment": "Echo augment",
+  "@echoAugment": {
+    "description": "From the iOS app's string catalog."
+  },
+  "effectsThatOnlyApplyInCombatTalents": "Effects that only apply in combat — talents, gear set bonuses, exotics — are switched on under Modifiers.",
+  "@effectsThatOnlyApplyInCombatTalents": {
+    "description": "From the iOS app's string catalog."
+  },
+  "empty": "Empty",
+  "@empty": {
+    "description": "From the iOS app's string catalog."
+  },
+  "enterANumber": "Enter a number.",
+  "@enterANumber": {
+    "description": "From the iOS app's string catalog."
+  },
+  "exampleValuesChangeAnyOfThemTo": "Example values. Change any of them to keep this build in slot {p0}.",
+  "@exampleValuesChangeAnyOfThemTo": {
+    "description": "From the iOS app's string catalog.",
+    "placeholders": {
+      "p0": {
+        "type": "String"
+      }
+    }
+  },
+  "exotic": "Exotic",
+  "@exotic": {
+    "description": "From the iOS app's string catalog."
+  },
+  "exoticGear": "Exotic gear",
+  "@exoticGear": {
+    "description": "From the iOS app's string catalog."
+  },
+  "exoticWeapons": "Exotic weapons",
+  "@exoticWeapons": {
+    "description": "From the iOS app's string catalog."
+  },
+  "expanded": "Expanded",
+  "@expanded": {
+    "description": "From the iOS app's string catalog."
+  },
+  "expectedDamageOfNonstopFireAtThe": "Expected damage of nonstop fire at the selected target. The line averages one magazine and its reload.",
+  "@expectedDamageOfNonstopFireAtThe": {
+    "description": "From the iOS app's string catalog."
+  },
+  "extraAmplifiedDamage": "Extra amplified damage",
+  "@extraAmplifiedDamage": {
+    "description": "From the iOS app's string catalog."
+  },
+  "extraCriticalHitChance": "Extra critical hit chance",
+  "@extraCriticalHitChance": {
+    "description": "From the iOS app's string catalog."
+  },
+  "extraCriticalHitDamage": "Extra critical hit damage",
+  "@extraCriticalHitDamage": {
+    "description": "From the iOS app's string catalog."
+  },
+  "extraDamageToArmor": "Extra damage to armor",
+  "@extraDamageToArmor": {
+    "description": "From the iOS app's string catalog."
+  },
+  "extraHeadshotDamage": "Extra headshot damage",
+  "@extraHeadshotDamage": {
+    "description": "From the iOS app's string catalog."
+  },
+  "extraMagazineSize": "Extra magazine size",
+  "@extraMagazineSize": {
+    "description": "From the iOS app's string catalog."
+  },
+  "extraOutOfCoverDamage": "Extra out-of-cover damage",
+  "@extraOutOfCoverDamage": {
+    "description": "From the iOS app's string catalog."
+  },
+  "extraRateOfFire": "Extra rate of fire",
+  "@extraRateOfFire": {
+    "description": "From the iOS app's string catalog."
+  },
+  "extraReloadSpeed": "Extra reload speed",
+  "@extraReloadSpeed": {
+    "description": "From the iOS app's string catalog."
+  },
+  "extraTotalWeaponDamage": "Extra total weapon damage",
+  "@extraTotalWeaponDamage": {
+    "description": "From the iOS app's string catalog."
+  },
+  "fightScenario": "Fight scenario",
+  "@fightScenario": {
+    "description": "From the iOS app's string catalog."
+  },
+  "fixTheInputsAboveToSeeDps": "Fix the inputs above to see DPS over time.",
+  "@fixTheInputsAboveToSeeDps": {
+    "description": "From the iOS app's string catalog."
+  },
+  "formulaAndDataSources": "Formula & data sources",
+  "@formulaAndDataSources": {
+    "description": "From the iOS app's string catalog."
+  },
+  "found": "Found",
+  "@found": {
+    "description": "From the iOS app's string catalog."
+  },
+  "foundMoreThanOneValuePickThe": "Found more than one value. Pick the right one.",
+  "@foundMoreThanOneValuePickThe": {
+    "description": "From the iOS app's string catalog."
+  },
+  "fromAScreenshot": "From a screenshot",
+  "@fromAScreenshot": {
+    "description": "From the iOS app's string catalog."
+  },
+  "fromAScreenshotOrTheCamera": "From a screenshot or the camera",
+  "@fromAScreenshotOrTheCamera": {
+    "description": "From the iOS app's string catalog."
+  },
+  "fullMagazineValueRounds": "Full magazine ({p0} rounds)",
+  "@fullMagazineValueRounds": {
+    "description": "From the iOS app's string catalog.",
+    "placeholders": {
+      "p0": {
+        "type": "String"
+      }
+    }
+  },
+  "fullStacksAfter": "Full stacks after",
+  "@fullStacksAfter": {
+    "description": "From the iOS app's string catalog."
+  },
+  "gameDataCouldNotBeLoaded": "Game data could not be loaded",
+  "@gameDataCouldNotBeLoaded": {
+    "description": "From the iOS app's string catalog."
+  },
+  "gameDataDiv2hubGameDataLicensedCc": "Game data: div2hub/game-data, licensed CC BY 4.0. Inspired by MarcoStyle''s DPS sheet.",
+  "@gameDataDiv2hubGameDataLicensedCc": {
+    "description": "From the iOS app's string catalog."
+  },
+  "gearSet": "Gear set",
+  "@gearSet": {
+    "description": "From the iOS app's string catalog."
+  },
+  "gearSetBackpack": "Gear set backpack",
+  "@gearSetBackpack": {
+    "description": "From the iOS app's string catalog."
+  },
+  "gearSetChest": "Gear set chest",
+  "@gearSetChest": {
+    "description": "From the iOS app's string catalog."
+  },
+  "gearSets": "Gear sets",
+  "@gearSets": {
+    "description": "From the iOS app's string catalog."
+  },
+  "gearTalents": "Gear talents",
+  "@gearTalents": {
+    "description": "From the iOS app's string catalog."
+  },
+  "gun": "Gun",
+  "@gun": {
+    "description": "From the iOS app's string catalog."
+  },
+  "gunName": "Gun name",
+  "@gunName": {
+    "description": "From the iOS app's string catalog."
+  },
+  "gunNotInTheGunList": "Gun not in the gun list",
+  "@gunNotInTheGunList": {
+    "description": "From the iOS app's string catalog."
+  },
+  "gunOutOfCoverAttribute": "Gun out-of-cover attribute",
+  "@gunOutOfCoverAttribute": {
+    "description": "From the iOS app's string catalog."
+  },
+  "head": "Head",
+  "@head": {
+    "description": "From the iOS app's string catalog."
+  },
+  "headshotDamage": "Headshot damage",
+  "@headshotDamage": {
+    "description": "From the iOS app's string catalog."
+  },
+  "headshotRate": "Headshot rate",
+  "@headshotRate": {
+    "description": "From the iOS app's string catalog."
+  },
+  "health": "Health",
+  "@health": {
+    "description": "From the iOS app's string catalog."
+  },
+  "healthInCover": "Health · in cover",
+  "@healthInCover": {
+    "description": "From the iOS app's string catalog."
+  },
+  "healthOutOfCover": "Health · out of cover",
+  "@healthOutOfCover": {
+    "description": "From the iOS app's string catalog."
+  },
+  "hitsOnArmor": "Hits on armor",
+  "@hitsOnArmor": {
+    "description": "From the iOS app's string catalog."
+  },
+  "howToEnterValues": "How to enter values",
+  "@howToEnterValues": {
+    "description": "From the iOS app's string catalog."
+  },
+  "import": "Import",
+  "@import": {
+    "description": "From the iOS app's string catalog."
+  },
+  "importBuild": "Import build",
+  "@importBuild": {
+    "description": "From the iOS app's string catalog."
+  },
+  "importInto": "Import into",
+  "@importInto": {
+    "description": "From the iOS app's string catalog."
+  },
+  "importingReplacesValue": "Importing replaces {p0}.",
+  "@importingReplacesValue": {
+    "description": "From the iOS app's string catalog.",
+    "placeholders": {
+      "p0": {
+        "type": "String"
+      }
+    }
+  },
+  "inCover": "In cover",
+  "@inCover": {
+    "description": "From the iOS app's string catalog."
+  },
+  "intel": "Intel",
+  "@intel": {
+    "description": "From the iOS app's string catalog."
+  },
+  "lmg": "LMG",
+  "@lmg": {
+    "description": "From the iOS app's string catalog."
+  },
+  "leaveTheNameEmptyToCallIt": "Leave the name empty to call it {p0}.",
+  "@leaveTheNameEmptyToCallIt": {
+    "description": "From the iOS app's string catalog.",
+    "placeholders": {
+      "p0": {
+        "type": "String"
+      }
+    }
+  },
+  "link": "Link",
+  "@link": {
+    "description": "From the iOS app's string catalog."
+  },
+  "links": "Links",
+  "@links": {
+    "description": "From the iOS app's string catalog."
+  },
+  "loadingMap": "Loading map",
+  "@loadingMap": {
+    "description": "From the iOS app's string catalog."
+  },
+  "magazineSize": "Magazine size",
+  "@magazineSize": {
+    "description": "From the iOS app's string catalog."
+  },
+  "map": "Map",
+  "@map": {
+    "description": "From the iOS app's string catalog."
+  },
+  "mapOfWashingtonDc": "Map of Washington DC",
+  "@mapOfWashingtonDc": {
+    "description": "From the iOS app's string catalog."
+  },
+  "mapUnavailable": "Map unavailable",
+  "@mapUnavailable": {
+    "description": "From the iOS app's string catalog."
+  },
+  "marcostyleOnYoutube": "MarcoStyle on YouTube",
+  "@marcostyleOnYoutube": {
+    "description": "From the iOS app's string catalog."
+  },
+  "marcostyleSDpsSheet": "MarcoStyle''s DPS sheet",
+  "@marcostyleSDpsSheet": {
+    "description": "From the iOS app's string catalog."
+  },
+  "marksmanRifle": "Marksman rifle",
+  "@marksmanRifle": {
+    "description": "From the iOS app's string catalog."
+  },
+  "mixedFight": "Mixed fight",
+  "@mixedFight": {
+    "description": "From the iOS app's string catalog."
+  },
+  "model": "Model",
+  "@model": {
+    "description": "From the iOS app's string catalog."
+  },
+  "modifier": "Modifier",
+  "@modifier": {
+    "description": "From the iOS app's string catalog."
+  },
+  "modifiers": "Modifiers",
+  "@modifiers": {
+    "description": "From the iOS app's string catalog."
+  },
+  "mostCommunitySourcesSayYesSomeCalculators": "Most community sources say yes; some calculators add it to the weapon damage pool.",
+  "@mostCommunitySourcesSayYesSomeCalculators": {
+    "description": "From the iOS app's string catalog."
+  },
+  "mustBeAtLeastValue": "Must be at least {p0}.",
+  "@mustBeAtLeastValue": {
+    "description": "From the iOS app's string catalog.",
+    "placeholders": {
+      "p0": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "mustBeBetweenValueAndValue": "Must be between {p0} and {p1}.",
+  "@mustBeBetweenValueAndValue": {
+    "description": "From the iOS app's string catalog.",
+    "placeholders": {
+      "p0": {
+        "type": "int",
+        "format": "decimalPattern"
+      },
+      "p1": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "mustBeGreaterThan0": "Must be greater than 0.",
+  "@mustBeGreaterThan0": {
+    "description": "From the iOS app's string catalog."
+  },
+  "name": "Name",
+  "@name": {
+    "description": "From the iOS app's string catalog."
+  },
+  "named": "Named",
+  "@named": {
+    "description": "From the iOS app's string catalog."
+  },
+  "nextField": "Next field",
+  "@nextField": {
+    "description": "From the iOS app's string catalog."
+  },
+  "noWeaponStatsValuesFoundMakeSure": "No Weapon Stats values found. Make sure the labels and their numbers are in the picture.",
+  "@noWeaponStatsValuesFoundMakeSure": {
+    "description": "From the iOS app's string catalog."
+  },
+  "noEvent": "No event",
+  "@noEvent": {
+    "description": "From the iOS app's string catalog."
+  },
+  "noKnownWeaponClassInTheLink": "No known weapon class in the link; assault rifle was used.",
+  "@noKnownWeaponClassInTheLink": {
+    "description": "From the iOS app's string catalog."
+  },
+  "noLabelNextToItThisIs": "No label next to it: this is the largest number in the picture.",
+  "@noLabelNextToItThisIs": {
+    "description": "From the iOS app's string catalog."
+  },
+  "noStacksToBuildUpFullDamage": "No stacks to build up: full damage from the first shot.",
+  "@noStacksToBuildUpFullDamage": {
+    "description": "From the iOS app's string catalog."
+  },
+  "noTextFoundUseASharpScreenshot": "No text found. Use a sharp screenshot of the Weapon Stats page.",
+  "@noTextFoundUseASharpScreenshot": {
+    "description": "From the iOS app's string catalog."
+  },
+  "notActiveForValue": "Not active for {p0}",
+  "@notActiveForValue": {
+    "description": "From the iOS app's string catalog.",
+    "placeholders": {
+      "p0": {
+        "type": "String"
+      }
+    }
+  },
+  "notFound": "Not found",
+  "@notFound": {
+    "description": "From the iOS app's string catalog."
+  },
+  "notImported": "Not imported",
+  "@notImported": {
+    "description": "From the iOS app's string catalog."
+  },
+  "notWithinValueS": "Not within {p0} s",
+  "@notWithinValueS": {
+    "description": "From the iOS app's string catalog.",
+    "placeholders": {
+      "p0": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "now": "Now",
+  "@now": {
+    "description": "From the iOS app's string catalog."
+  },
+  "onlyEffectsThatAreNotAlreadyPart": "Only effects that are not already part of the Weapon Stats page are listed. Talents for other weapon classes are hidden.",
+  "@onlyEffectsThatAreNotAlreadyPart": {
+    "description": "From the iOS app's string catalog."
+  },
+  "onlyOneModifierFitsEachGearSlot": "Only one modifier fits each gear slot, so these saved ones were switched off: {p0}",
+  "@onlyOneModifierFitsEachGearSlot": {
+    "description": "From the iOS app's string catalog.",
+    "placeholders": {
+      "p0": {
+        "type": "String"
+      }
+    }
+  },
+  "openSettings": "Open Settings",
+  "@openSettings": {
+    "description": "From the iOS app's string catalog."
+  },
+  "openInSafari": "Open in Safari",
+  "@openInSafari": {
+    "description": "From the iOS app's string catalog."
+  },
+  "openTheWeaponStatsPageInGame": "Open the Weapon Stats page in game, outside of combat, and copy the values for the weapon you use. Crit damage already includes the 25 % base, headshot damage the weapon''s built-in bonus.",
+  "@openTheWeaponStatsPageInGame": {
+    "description": "From the iOS app's string catalog."
+  },
+  "openTheWeaponStatsPageInGame2": "Open the Weapon Stats page in game, outside of combat. You check every value before it is applied.",
+  "@openTheWeaponStatsPageInGame2": {
+    "description": "From the iOS app's string catalog."
+  },
+  "openThisLinkOnAnIphoneWith": "Open this link on an iPhone with DPS Calculator to import the build.",
+  "@openThisLinkOnAnIphoneWith": {
+    "description": "From the iOS app's string catalog."
+  },
+  "otherDamageBonus": "Other damage bonus",
+  "@otherDamageBonus": {
+    "description": "From the iOS app's string catalog."
+  },
+  "outOfCover": "Out of cover",
+  "@outOfCover": {
+    "description": "From the iOS app's string catalog."
+  },
+  "outOfCoverOption": "Out-of-cover option",
+  "@outOfCoverOption": {
+    "description": "From the iOS app's string catalog."
+  },
+  "overdriveEvent": "Overdrive event",
+  "@overdriveEvent": {
+    "description": "From the iOS app's string catalog."
+  },
+  "paradoxAugment": "Paradox augment",
+  "@paradoxAugment": {
+    "description": "From the iOS app's string catalog."
+  },
+  "pasteALink": "Paste a link",
+  "@pasteALink": {
+    "description": "From the iOS app's string catalog."
+  },
+  "pickTheOverdriveEventThatIsRunning": "Pick the overdrive event that is running to add its bonuses.",
+  "@pickTheOverdriveEventThatIsRunning": {
+    "description": "From the iOS app's string catalog."
+  },
+  "pickingAGunFillsItsRateOf": "Picking a gun fills its rate of fire, magazine and reload. Weapon damage and all other stats stay as you entered them.",
+  "@pickingAGunFillsItsRateOf": {
+    "description": "From the iOS app's string catalog."
+  },
+  "pistol": "Pistol",
+  "@pistol": {
+    "description": "From the iOS app's string catalog."
+  },
+  "pointTheCameraAtTheWeaponStats": "Point the camera at the Weapon Stats page.",
+  "@pointTheCameraAtTheWeaponStats": {
+    "description": "From the iOS app's string catalog."
+  },
+  "previousField": "Previous field",
+  "@previousField": {
+    "description": "From the iOS app's string catalog."
+  },
+  "rateOfFire": "Rate of fire",
+  "@rateOfFire": {
+    "description": "From the iOS app's string catalog."
+  },
+  "reaches95PercentPercentOfSustainedDps": "Reaches 95 % of sustained DPS after {p0} s.",
+  "@reaches95PercentPercentOfSustainedDps": {
+    "description": "From the iOS app's string catalog.",
+    "placeholders": {
+      "p0": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "readingTheText": "Reading the text…",
+  "@readingTheText": {
+    "description": "From the iOS app's string catalog."
+  },
+  "redline": "Redline",
+  "@redline": {
+    "description": "From the iOS app's string catalog."
+  },
+  "reload": "Reload",
+  "@reload": {
+    "description": "From the iOS app's string catalog."
+  },
+  "reloadFromEmpty": "Reload from empty.",
+  "@reloadFromEmpty": {
+    "description": "From the iOS app's string catalog."
+  },
+  "reloadSpeed": "Reload speed",
+  "@reloadSpeed": {
+    "description": "From the iOS app's string catalog."
+  },
+  "reloadTime": "Reload time",
+  "@reloadTime": {
+    "description": "From the iOS app's string catalog."
+  },
+  "rename": "Rename",
+  "@rename": {
+    "description": "From the iOS app's string catalog."
+  },
+  "renameBuild": "Rename build",
+  "@renameBuild": {
+    "description": "From the iOS app's string catalog."
+  },
+  "replaceValue": "Replace {p0}",
+  "@replaceValue": {
+    "description": "From the iOS app's string catalog.",
+    "placeholders": {
+      "p0": {
+        "type": "String"
+      }
+    }
+  },
+  "replaceThisBuild": "Replace this build?",
+  "@replaceThisBuild": {
+    "description": "From the iOS app's string catalog."
+  },
+  "replacesValue": "Replaces {p0}",
+  "@replacesValue": {
+    "description": "From the iOS app's string catalog.",
+    "placeholders": {
+      "p0": {
+        "type": "String"
+      }
+    }
+  },
+  "reset": "Reset",
+  "@reset": {
+    "description": "From the iOS app's string catalog."
+  },
+  "resetValue": "Reset {p0}",
+  "@resetValue": {
+    "description": "From the iOS app's string catalog.",
+    "placeholders": {
+      "p0": {
+        "type": "String"
+      }
+    }
+  },
+  "resetAllInputsAndModifiers": "Reset all inputs and modifiers?",
+  "@resetAllInputsAndModifiers": {
+    "description": "From the iOS app's string catalog."
+  },
+  "resetBuild": "Reset build",
+  "@resetBuild": {
+    "description": "From the iOS app's string catalog."
+  },
+  "resetThisBuild": "Reset this build?",
+  "@resetThisBuild": {
+    "description": "From the iOS app's string catalog."
+  },
+  "review": "Review",
+  "@review": {
+    "description": "From the iOS app's string catalog."
+  },
+  "rifle": "Rifle",
+  "@rifle": {
+    "description": "From the iOS app's string catalog."
+  },
+  "rollingDps": "Rolling DPS",
+  "@rollingDps": {
+    "description": "From the iOS app's string catalog."
+  },
+  "smg": "SMG",
+  "@smg": {
+    "description": "From the iOS app's string catalog."
+  },
+  "save": "Save",
+  "@save": {
+    "description": "From the iOS app's string catalog."
+  },
+  "scanStats": "Scan stats",
+  "@scanStats": {
+    "description": "From the iOS app's string catalog."
+  },
+  "scanWithTheCamera": "Scan with the camera",
+  "@scanWithTheCamera": {
+    "description": "From the iOS app's string catalog."
+  },
+  "scanned": "Scanned",
+  "@scanned": {
+    "description": "From the iOS app's string catalog."
+  },
+  "secondWeaponTalent": "Second weapon talent",
+  "@secondWeaponTalent": {
+    "description": "From the iOS app's string catalog."
+  },
+  "seconds": "Seconds",
+  "@seconds": {
+    "description": "From the iOS app's string catalog."
+  },
+  "settings": "Settings",
+  "@settings": {
+    "description": "From the iOS app's string catalog."
+  },
+  "shareBuild": "Share build",
+  "@shareBuild": {
+    "description": "From the iOS app's string catalog."
+  },
+  "shareOfHitsThatAreHeadshots": "Share of hits that are headshots.",
+  "@shareOfHitsThatAreHeadshots": {
+    "description": "From the iOS app's string catalog."
+  },
+  "shareOfShotsThatHit": "Share of shots that hit.",
+  "@shareOfShotsThatHit": {
+    "description": "From the iOS app's string catalog."
+  },
+  "sharedBuild": "Shared build",
+  "@sharedBuild": {
+    "description": "From the iOS app's string catalog."
+  },
+  "shotgun": "Shotgun",
+  "@shotgun": {
+    "description": "From the iOS app's string catalog."
+  },
+  "soundtrack": "Soundtrack",
+  "@soundtrack": {
+    "description": "From the iOS app's string catalog."
+  },
+  "sourceCodeOnGithub": "Source code on GitHub",
+  "@sourceCodeOnGithub": {
+    "description": "From the iOS app's string catalog."
+  },
+  "staysBelow95PercentPercentOfSustained": "Stays below 95 % of sustained DPS for all {p0} s.",
+  "@staysBelow95PercentPercentOfSustained": {
+    "description": "From the iOS app's string catalog.",
+    "placeholders": {
+      "p0": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "sustainedDps": "Sustained DPS",
+  "@sustainedDps": {
+    "description": "From the iOS app's string catalog."
+  },
+  "talentsGearSetsExotics": "Talents, gear sets, exotics",
+  "@talentsGearSetsExotics": {
+    "description": "From the iOS app's string catalog."
+  },
+  "tapABuildToSwitchToIt": "Tap a build to switch to it. Empty slots are left out.",
+  "@tapABuildToSwitchToIt": {
+    "description": "From the iOS app's string catalog."
+  },
+  "target": "Target",
+  "@target": {
+    "description": "From the iOS app's string catalog."
+  },
+  "targetIsOutOfCover": "Target is out of cover",
+  "@targetIsOutOfCover": {
+    "description": "From the iOS app's string catalog."
+  },
+  "targetOutOfCover": "Target out of cover",
+  "@targetOutOfCover": {
+    "description": "From the iOS app's string catalog."
+  },
+  "textRecognitionFailedTryAgain": "Text recognition failed. Try again.",
+  "@textRecognitionFailedTryAgain": {
+    "description": "From the iOS app's string catalog."
+  },
+  "theDivision2AtUbisoft": "The Division 2 at Ubisoft",
+  "@theDivision2AtUbisoft": {
+    "description": "From the iOS app's string catalog."
+  },
+  "theAuthorOnX": "The author on X",
+  "@theAuthorOnX": {
+    "description": "From the iOS app's string catalog."
+  },
+  "theBuildDataInThisLinkCan": "The build data in this link can''t be read. Copy the whole link and try again.",
+  "@theBuildDataInThisLinkCan": {
+    "description": "From the iOS app's string catalog."
+  },
+  "theCameraCanTScanRightNow": "The camera can''t scan right now. Try again or choose a screenshot.",
+  "@theCameraCanTScanRightNow": {
+    "description": "From the iOS app's string catalog."
+  },
+  "theCameraIsRestrictedOnThisDevice": "The camera is restricted on this device.",
+  "@theCameraIsRestrictedOnThisDevice": {
+    "description": "From the iOS app's string catalog."
+  },
+  "theDjtickleTargetWasInCoverPick": "The djtickle target was in cover. Pick the target in the calculator.",
+  "@theDjtickleTargetWasInCoverPick": {
+    "description": "From the iOS app's string catalog."
+  },
+  "theDjtickleTargetWasOutOfCover": "The djtickle target was out of cover. Pick the target in the calculator.",
+  "@theDjtickleTargetWasOutOfCover": {
+    "description": "From the iOS app's string catalog."
+  },
+  "theLabelCouldBelongToAnotherStat": "The label could belong to another stat too.",
+  "@theLabelCouldBelongToAnotherStat": {
+    "description": "From the iOS app's string catalog."
+  },
+  "theLabelWasOnlyPartlyReadable": "The label was only partly readable.",
+  "@theLabelWasOnlyPartlyReadable": {
+    "description": "From the iOS app's string catalog."
+  },
+  "theLargeDamageNumberOnTheWeapon": "The large damage number on the Weapon Stats page.",
+  "@theLargeDamageNumberOnTheWeapon": {
+    "description": "From the iOS app's string catalog."
+  },
+  "theSavedGunValueIsNoLonger": "The saved gun {p0} is no longer in the gun list. Its values were kept.",
+  "@theSavedGunValueIsNoLonger": {
+    "description": "From the iOS app's string catalog.",
+    "placeholders": {
+      "p0": {
+        "type": "String"
+      }
+    }
+  },
+  "theSourceCodeIsOpenSourceOn": "The source code is open source on GitHub. Ideas and feedback are welcome there.",
+  "@theSourceCodeIsOpenSourceOn": {
+    "description": "From the iOS app's string catalog."
+  },
+  "theseStayAsTheyAreEnterThem": "These stay as they are. Enter them by hand or scan again.",
+  "@theseStayAsTheyAreEnterThem": {
+    "description": "From the iOS app's string catalog."
+  },
+  "thisBuildCanTBeShared": "This build can''t be shared",
+  "@thisBuildCanTBeShared": {
+    "description": "From the iOS app's string catalog."
+  },
+  "thisDjtickleLinkHoldsNoBuilds": "This djtickle link holds no builds.",
+  "@thisDjtickleLinkHoldsNoBuilds": {
+    "description": "From the iOS app's string catalog."
+  },
+  "thisImageCouldnTBeOpenedTry": "This image couldn''t be opened. Try another screenshot.",
+  "@thisImageCouldnTBeOpenedTry": {
+    "description": "From the iOS app's string catalog."
+  },
+  "thisIsAFanProjectForTom": "This is a fan project for Tom Clancy''s The Division 2 and is not affiliated with Ubisoft, Massive Entertainment or Red Storm. All trademarks belong to their respective owners and are used for informational purposes only.",
+  "@thisIsAFanProjectForTom": {
+    "description": "From the iOS app's string catalog."
+  },
+  "thisIsNotADpsCalculatorOr": "This is not a DPS Calculator or djtickle build link.",
+  "@thisIsNotADpsCalculatorOr": {
+    "description": "From the iOS app's string catalog."
+  },
+  "thisLinkComesFromANewerVersion": "This link comes from a newer version of DPS Calculator. Update the app to import it.",
+  "@thisLinkComesFromANewerVersion": {
+    "description": "From the iOS app's string catalog."
+  },
+  "thisSecond": "This second",
+  "@thisSecond": {
+    "description": "From the iOS app's string catalog."
+  },
+  "timeToEmpty": "Time to empty",
+  "@timeToEmpty": {
+    "description": "From the iOS app's string catalog."
+  },
+  "tooManyShotsToChartMoreThan": "Too many shots to chart: more than {p0} shots and reloads.",
+  "@tooManyShotsToChartMoreThan": {
+    "description": "From the iOS app's string catalog.",
+    "placeholders": {
+      "p0": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "totalWeaponDamage": "Total weapon damage",
+  "@totalWeaponDamage": {
+    "description": "From the iOS app's string catalog."
+  },
+  "totalWeaponDamageAsItsOwnMultiplier": "Total weapon damage as its own multiplier",
+  "@totalWeaponDamageAsItsOwnMultiplier": {
+    "description": "From the iOS app's string catalog."
+  },
+  "tryAgain": "Try again",
+  "@tryAgain": {
+    "description": "From the iOS app's string catalog."
+  },
+  "ubisoftDoesNotPublishTheDamageFormula": "Ubisoft does not publish the damage formula. This app uses the community model: additive weapon damage, total weapon damage and amplified damage as separate multipliers, crit and headshot damage adding together, and damage to armor or health per hit.",
+  "@ubisoftDoesNotPublishTheDamageFormula": {
+    "description": "From the iOS app's string catalog."
+  },
+  "unknownFieldValue": "Unknown field {p0}",
+  "@unknownFieldValue": {
+    "description": "From the iOS app's string catalog.",
+    "placeholders": {
+      "p0": {
+        "type": "String"
+      }
+    }
+  },
+  "unknownModifier": "Unknown modifier",
+  "@unknownModifier": {
+    "description": "From the iOS app's string catalog."
+  },
+  "unnamed": "Unnamed",
+  "@unnamed": {
+    "description": "From the iOS app's string catalog."
+  },
+  "useValue": "Use {p0}",
+  "@useValue": {
+    "description": "From the iOS app's string catalog.",
+    "placeholders": {
+      "p0": {
+        "type": "String"
+      }
+    }
+  },
+  "usedByMixedFight": "Used by Mixed fight.",
+  "@usedByMixedFight": {
+    "description": "From the iOS app's string catalog."
+  },
+  "valuesFoundValueOfValue": "Values found: {p0} of {p1}",
+  "@valuesFoundValueOfValue": {
+    "description": "From the iOS app's string catalog.",
+    "placeholders": {
+      "p0": {
+        "type": "int",
+        "format": "decimalPattern"
+      },
+      "p1": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "vanguard": "Vanguard",
+  "@vanguard": {
+    "description": "From the iOS app's string catalog."
+  },
+  "variant": "Variant",
+  "@variant": {
+    "description": "From the iOS app's string catalog."
+  },
+  "versionValue": "Version {p0}",
+  "@versionValue": {
+    "description": "From the iOS app's string catalog.",
+    "placeholders": {
+      "p0": {
+        "type": "String"
+      }
+    }
+  },
+  "weapon": "Weapon",
+  "@weapon": {
+    "description": "From the iOS app's string catalog."
+  },
+  "weaponStatsPage": "Weapon Stats page",
+  "@weaponStatsPage": {
+    "description": "From the iOS app's string catalog."
+  },
+  "weaponClass": "Weapon class",
+  "@weaponClass": {
+    "description": "From the iOS app's string catalog."
+  },
+  "weaponDamage": "Weapon damage",
+  "@weaponDamage": {
+    "description": "From the iOS app's string catalog."
+  },
+  "weaponDamageBonusOnCard": "Weapon damage bonus on card",
+  "@weaponDamageBonusOnCard": {
+    "description": "From the iOS app's string catalog."
+  },
+  "weaponTalent": "Weapon talent",
+  "@weaponTalent": {
+    "description": "From the iOS app's string catalog."
+  },
+  "weaponTalents": "Weapon talents",
+  "@weaponTalents": {
+    "description": "From the iOS app's string catalog."
+  },
+  "whyThisNumber": "Why this number",
+  "@whyThisNumber": {
+    "description": "From the iOS app's string catalog."
+  },
+  "yourSavedInputsCouldnTBeRestored": "Your saved inputs couldn''t be restored and were reset to the defaults.",
+  "@yourSavedInputsCouldnTBeRestored": {
+    "description": "From the iOS app's string catalog."
+  },
+  "yourWeaponDamagePoolOnlyNeededFor": "Your weapon damage pool. Only needed for conditional weapon damage talents.",
+  "@yourWeaponDamagePoolOnlyNeededFor": {
+    "description": "From the iOS app's string catalog."
+  },
+  "djtickleBuildValue": "djtickle build {p0}",
+  "@djtickleBuildValue": {
+    "description": "From the iOS app's string catalog.",
+    "placeholders": {
+      "p0": {
+        "type": "String"
+      }
+    }
+  },
+  "one4PieceGearSet": "one 4-piece gear set",
+  "@one4PieceGearSet": {
+    "description": "From the iOS app's string catalog."
+  },
+  "oneBackpackTalent": "one backpack talent",
+  "@oneBackpackTalent": {
+    "description": "From the iOS app's string catalog."
+  },
+  "oneChestTalent": "one chest talent",
+  "@oneChestTalent": {
+    "description": "From the iOS app's string catalog."
+  },
+  "oneExoticArmorPiece": "one exotic armor piece",
+  "@oneExoticArmorPiece": {
+    "description": "From the iOS app's string catalog."
+  },
+  "oneTalentPerWeapon": "one talent per weapon",
+  "@oneTalentPerWeapon": {
+    "description": "From the iOS app's string catalog."
+  },
+  "buildCouldNotBeShared": "The build couldn''t be shared.",
+  "@buildCouldNotBeShared": {
+    "description": "Snack bar when Android's share sheet fails to open for Share build. iOS's share sheet can't fail this way."
+  },
+  "shareBuildMessage": "Open this link with DPS Calculator to import the build.",
+  "@shareBuildMessage": {
+    "description": "Text shared with a build's link. iOS says \"on an iPhone\"; the Android app opens the same links, so the platform is left out."
+  },
+  "noResultsForValue": "No Results for “{p0}”",
+  "@noResultsForValue": {
+    "description": "Gun picker: title when the search finds no gun; the placeholder is the search text. iOS shows the system's ContentUnavailableView.search title, which Android does not have.",
+    "placeholders": {
+      "p0": {
+        "type": "String"
+      }
+    }
+  },
+  "checkTheSpellingOrTryANewSearch": "Check the spelling or try a new search.",
+  "@checkTheSpellingOrTryANewSearch": {
+    "description": "Gun picker: shown below the no-results title. iOS shows the system's ContentUnavailableView.search description, which Android does not have."
+  },
+  "damageTooLargeToChart": "The damage is too large to chart. Check the inputs above.",
+  "@damageTooLargeToChart": {
+    "description": "DPS over time panel: shown instead of the chart when the inputs are so large that the damage overflows to infinity. iOS has no such message."
+  },
+  "andListPair": "{p0} and {p1}",
+  "@andListPair": {
+    "description": "A list of two names, as iOS formats lists (ListFormatStyle .and).",
+    "placeholders": {
+      "p0": {
+        "type": "String"
+      },
+      "p1": {
+        "type": "String"
+      }
+    }
+  },
+  "andListMiddle": "{p0}, {p1}",
+  "@andListMiddle": {
+    "description": "Appends a middle item to a list of three or more names.",
+    "placeholders": {
+      "p0": {
+        "type": "String"
+      },
+      "p1": {
+        "type": "String"
+      }
+    }
+  },
+  "andListEnd": "{p0}, and {p1}",
+  "@andListEnd": {
+    "description": "Appends the last item to a list of three or more names.",
+    "placeholders": {
+      "p0": {
+        "type": "String"
+      },
+      "p1": {
+        "type": "String"
+      }
+    }
+  },
+  "openInBrowser": "Open in browser",
+  "@openInBrowser": {
+    "description": "Map tab: opens division2map.com in the browser. Android's counterpart of the iOS \"Open in Safari\"."
+  },
+  "linkCouldNotBeOpened": "The link could not be opened.",
+  "@linkCouldNotBeOpened": {
+    "description": "Snack bar when no app on the device opens a link from the Map or Intel tab."
+  },
+  "mapServerReturnedError": "The map server returned error {p0}.",
+  "@mapServerReturnedError": {
+    "description": "Map tab error message; the placeholder is the HTTP status code, e.g. 503. iOS shows the system's text for the status code, which Android does not have.",
+    "placeholders": {
+      "p0": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "mapServerNotFound": "The map server could not be found. Check your internet connection.",
+  "@mapServerNotFound": {
+    "description": "Map tab error message when the server's name can't be looked up, which is also what Android reports when the device is offline. iOS shows the system's text for the network error, which Android does not have."
+  },
+  "mapServerConnectionFailed": "Could not connect to the map server.",
+  "@mapServerConnectionFailed": {
+    "description": "Map tab error message when the connection to the map server fails or is refused. iOS shows the system's text for the network error, which Android does not have."
+  },
+  "mapServerTimedOut": "The map server took too long to respond.",
+  "@mapServerTimedOut": {
+    "description": "Map tab error message when loading the map times out. iOS shows the system's text for the network error, which Android does not have."
+  },
+  "mapSecureConnectionFailed": "A secure connection to the map server could not be made.",
+  "@mapSecureConnectionFailed": {
+    "description": "Map tab error message when the TLS handshake with the map server fails. iOS shows the system's text for the network error, which Android does not have."
+  },
+  "mapCouldNotBeLoaded": "The map could not be loaded.",
+  "@mapCouldNotBeLoaded": {
+    "description": "Map tab error message for any other failure of the web view. iOS shows the system's text for the error, which Android does not have."
+  },
+  "scanTakePhoto": "Take a photo",
+  "@scanTakePhoto": {
+    "description": "Shutter button of the stats camera. Android takes one photo and reads it; iOS reads the camera live and has a Review button instead."
+  },
+  "scanPhotoIsReadOnThisDevice": "The photo is read on this device and deleted right away.",
+  "@scanPhotoIsReadOnThisDevice": {
+    "description": "Caption under the instruction in the stats camera (Android only)."
+  },
+  "scanSettingsCouldNotBeOpened": "Settings couldn''t be opened. Allow camera access for DPS Calculator in the system settings.",
+  "@scanSettingsCouldNotBeOpened": {
+    "description": "Snack bar when Open Settings (after camera access was denied) can't open the app's system settings page. iOS's settings link can't fail this way."
+  }
+}

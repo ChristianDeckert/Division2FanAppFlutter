@@ -1,0 +1,17 @@
+{
+  "scanTakePhoto": {
+    "en": "Take a photo",
+    "de": "Foto aufnehmen",
+    "description": "Shutter button of the stats camera. Android takes one photo and reads it; iOS reads the camera live and has a Review button instead."
+  },
+  "scanPhotoIsReadOnThisDevice": {
+    "en": "The photo is read on this device and deleted right away.",
+    "de": "Das Foto wird auf diesem Gerät gelesen und gleich danach gelöscht.",
+    "description": "Caption under the instruction in the stats camera (Android only)."
+  },
+  "scanSettingsCouldNotBeOpened": {
+    "en": "Settings couldn't be opened. Allow camera access for DPS Calculator in the system settings.",
+    "de": "Die Einstellungen konnten nicht geöffnet werden. Erlaube DPS Calculator den Kamerazugriff in den Systemeinstellungen.",
+    "description": "Snack bar when Open Settings (after camera access was denied) can't open the app's system settings page. iOS's settings link can't fail this way."
+  }
+}
